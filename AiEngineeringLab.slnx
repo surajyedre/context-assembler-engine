@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/projects/" />
+  <Folder Name="/projects/01-context-assembler/">
+    <Project Path="projects/01-context-assembler/ContextAssemblerEngine/ContextAssemblerEngine.csproj" />
+  </Folder>
+</Solution>
